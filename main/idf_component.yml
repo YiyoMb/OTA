@@ -1,0 +1,3 @@
+dependencies:
+  protocol_examples_common:
+    override_path: "C:/Users/aldoy/esp/v5.5/esp-idf/examples/common_components/protocol_examples_common"

@@ -1,0 +1,2 @@
+source C:/ssl2/ssl/build/bootloader/gdbinit/symbols
+source C:/ssl2/ssl/build/bootloader/gdbinit/connect
